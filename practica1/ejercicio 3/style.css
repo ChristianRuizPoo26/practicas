@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Pixelify+Sans:wght@400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 10px;
+    padding: 10px;
+    font-family: "Libre Baskerville", serif;
+    color: #ffffff;
+    text-shadow: 1px 2px 2px #360101;
+}
+
+body {
+    /* background: #990303; */
+    background-image: url(https://assets.php.earth/docs/php/community/elephpantblue.png);
+    /* Evita que la imagen se repita como un mosaico */
+    background-repeat: no-repeat;
+
+    /* Ajusta la imagen para cubrir todo el espacio disponible sin deformarse */
+    background-size: cover;
+
+    /* Centra la imagen en la pantalla */
+    background-position: center center;
+
+    /* Opcional: fija la imagen para que no se mueva al hacer scroll */
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    padding: 20px;
+}
+
+.card {
+    background-color: #2f00dabb;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 840px;
+    padding: 35px 30px;
+    text-align: left;
+
+}
+
+.card h1 {
+    color: #ffffff;
+    font-size: 4rem;
+    font-weight: 100;
+    margin-bottom: 8px;
+    text-align: left;
+    font-family: "Jacquard 12", sans-serif;
+}
+
+.card p.subtitle {
+    color: #ffffff;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    padding: 12px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #1e293b;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.form-group input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 2px 2px 7px 1px #360101;
+}
+
+.btn-submit:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-submit:active {
+    transform: scale(0.99);
+}
