@@ -1,3 +1,19 @@
+<?php
+define('IVA_HOSTELERIA', 10);
+$cafes = 2;
+$precioCafe = 1.40;
+$tostadas = 1;
+$precioTostada = 2.20;
+$subtotal = ($cafes * $precioCafe) + ($tostadas * $precioTostada);
+$iva = ($subtotal * IVA_HOSTELERIA) / 100;
+$total = $subtotal + $iva;
+if ($total > 10) {
+    $regalo = 'Un chupito de la casa';
+} else {
+    $regalo = 'Sin regalo esta vez.';
+}
+
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -86,26 +102,26 @@
             </tr>
             <tr>
                 <td>Cafés</td>
-                <td class="num">4 ud.</td>
+                <td class="num"><?= $cafes ?></td>
             </tr>
             <tr>
                 <td>Tostadas</td>
-                <td class="num">2 ud.</td>
+                <td class="num"><?= $tostadas ?></td>
             </tr>
             <tr>
                 <td>Subtotal</td>
-                <td class="num">10,00 €</td>
+                <td class="num"><?= number_format($subtotal, 2) ?>€</td>
             </tr>
             <tr>
                 <td>IVA (10 %)</td>
-                <td class="num">1,00 €</td>
+                <td class="num"><?= number_format($iva, 2) ?>€</td>
             </tr>
             <tr>
                 <td>Total</td>
-                <td class="num">11,00 €</td>
+                <td class="num"><?= number_format($total, 2) ?>€</td>
             </tr>
         </table>
-        <p class="ok">Regalo: Un chupito de la casa</p>
+        <p class="ok"><?= $regalo ?></p>
     </div>
 
 </body>
