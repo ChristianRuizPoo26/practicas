@@ -56,14 +56,14 @@ if ($media >= 5 && $examen >= 4) {
         <h3 class="titulo">Evaluación del módulo</h3>
         <table class="tabla">
             <tr><th>Dato</th><th>Valor</th></tr>
-            <tr><td>Alumno</td><td>Carlos Pérez</td></tr>
-            <tr><td>Módulo</td><td>Bases de datos</td></tr>
-            <tr><td>Examen (50 %)</td><td class="num">4,5</td></tr>
-            <tr><td>Prácticas (30 %)</td><td class="num">6,0</td></tr>
-            <tr><td>Trabajo (20 %)</td><td class="num">7,0</td></tr>
-            <tr><td>Nota media</td><td class="num">5,45</td></tr>
+            <tr><td>Alumno</td><td><?= $alumno ?></td></tr>
+            <tr><td>Módulo</td><td><?= $modulo ?></td></tr>
+            <tr><td>Examen (50 %)</td><td class="num"><?= $examen ?></td></tr>
+            <tr><td>Prácticas (30 %)</td><td class="num"><?= $practicas ?></td></tr>
+            <tr><td>Trabajo (20 %)</td><td class="num"><?= $trabajo ?></td></tr>
+            <tr><td>Nota media</td><td class="num"><?= $media ?></td></tr>
         </table>
-        <p class="ok">Aprobado</p>
+        <p class=<?= $clase ?>><?= $mensaje ?></p>
     </div>
 
 </body>
